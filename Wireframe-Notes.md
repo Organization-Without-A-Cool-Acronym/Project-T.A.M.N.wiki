@@ -1,0 +1,3 @@
+The wireframe sketch was used to get a rough idea of how the layout would look for the app's users. The medium fidelity frame is largely the same as the sketch but more presentable with color coordination to help distinguish the different parts of the app. 
+
+After talking with my sponsor and understanding how the app would function and what their business model was, I determined a basic structure for the wireframe and made sure to address what the app needed to do from showing parking spots available to displaying ads which are the sole means of generating revenue for his business. Further feedback is still required from the sponsor, in which case the diagram made change to suit their needs. 
