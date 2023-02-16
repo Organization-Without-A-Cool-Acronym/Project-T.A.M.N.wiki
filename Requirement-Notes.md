@@ -1,5 +1,5 @@
 # General Requirement Statement Notes
-Add notes related to requirement statements in general.
+Requirement statements are written before the development process as a means to clearly define what a project should do. It is incredibly important to write good requirements as failing to do so will result in having to go back and do even more work on a project.
 ## Product and Process Requirements
 Differentiate between a product requirement and a process requirement. (SWEBOK 1.2)
 ## Functional and Nonfunctional Requirements
@@ -35,9 +35,32 @@ Vague and general terms should be avoided such as:
 - Incomplete references (not specifying the reference with its date and version number, not specifying the applicable parts of the reference to restrict the verification of work)
 - Negative statements (such as statements of system capability not to be provided)
 ## Requirements attributes
-Summarize and cite 29148-2018 5.2.8
+Examples of requirement attributes:
+- Identification
+- Stakeholder priority
+- Dependency
+- Risk
+- Source
+- Rationale
+- Difficulty
+- Type (Used for categorizing requirements, depends on whether they are functional or non functional)
+
+Examples of functional requirement types
+- Performance
+- Usability/Quality-in-use
+- Interface
+- Design Constraints
+- Process requirements
+
+Examples of nonfucntional requirement types
+- Quality requirements
+- Human factors requirements
+
 # Sample Requirement Statement
-Write one good original requirement for any software project.
+This requirement is an example made in class for Hodges University
+
+In order to abide by the Freedom of Information Act, Hodges University shall provide a process by which every person may request access to a public college or univeristy's records or information using the University's website.
+
 ## Characteristics of this individual requirement
 List each characteristic of individual requirements from 5.2.5 and justify how your requirement possesses that characteristic.
 For example:
