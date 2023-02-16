@@ -1,9 +1,9 @@
 # General Requirement Statement Notes
 Requirement statements are written before the development process as a means to clearly define what a project should do. It is incredibly important to write good requirements as failing to do so will result in having to go back and do even more work on a project.
 ## Product and Process Requirements
-Differentiate between a product requirement and a process requirement. (SWEBOK 1.2)
+A product requirement is a constraint on the software to be developed while a process requirement is a constraint on the development process itself.
 ## Functional and Nonfunctional Requirements
-Differentiate between a functional requirement and a nonfunctional requirement. (SWEBOK 1.3)
+A functional requirement describes the functions that the software executes while a nonfunctional requirement acts as a constraint to the system. Functional requirements tend to be testable with a finite state of steps (Ex: logging into a system with a username or password). Nonfunctional requirements constrain the system in ways that ideally improve factors such as safety, performance and maintainability. 
 ## Requirements Construct
 A requirement is a statemenet that:
 - can be verified
