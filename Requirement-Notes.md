@@ -59,16 +59,23 @@ Examples of nonfucntional requirement types
 # Sample Requirement Statement
 This requirement is an example made in class for Hodges University
 
-In order to abide by the Freedom of Information Act, Hodges University shall provide a process by which every person may request access to a public college or univeristy's records or information using the University's website.
+In order to abide by the Freedom of Information Act, Hodges University shall provide a process by which every person may request access to a public college or univeristy's records or information that is neither protected or private using the University's website.
 
 ## Characteristics of this individual requirement
-List each characteristic of individual requirements from 5.2.5 and justify how your requirement possesses that characteristic.
-For example:
-Conforming: This requirement uses a syntax templates from 29148-2018 5.2.4 Figure 1 — Examples of functional requirements syntax.  
+- Necessary: By making information available, Hodge's University is not in violation of the Freedom of Information Act. 
+- Implementation Free: The requirement states what is needed, (information will be available on the website), not how it should be met.
+- Unambiguous: The requirement is simple to understand (information available on website)
+- Consistent: The requirement specifies that it will not give out protected or private information that other requirements will specify be kept.
+- Complete: The requirement follows the format of condition, subject, action, object/restraint.
+- Singular: Includes only one requirement, that public information can be accessed through the website.
+- Feasible: The requirement is technically feasible. It should be easy enough to allow users to search the school's databases for whatever information is available. 
+- Traceable: Requirement is traceable.
+- Verifiable: The requirement can be verified through a trial run in which a mock user requests information through the website.
+
 ## Requirements language criteria
-Justify how your requirement meets all of the criteria from 5.2.7.
+The requirement meets all of the language criteria.
 ## Requirements attributes
 Include at least the following attributes from 2.5.8: 
-Identification: It must be uniquely identified so that it can be subjected to software configuration management over the entire life cycle of the feature and of the software. (If the requirement is related to making a payment on an order for example, the unique identifier could be words, like Order.Pay, or numbers, like 1., or a combination, like Order-1.)
-Stakeholder Priority: It must have a priority rating to enable tradeoffs in the face of finite resources and a status value to enable project progress to be monitored. (You could just write "Priority: Highest" or High, Medium, Low, Lowest, or use 1-5 with 1 being highest) See [factors that influence the prioritization of requirementsLinks to an external site.](https://www.modernanalyst.com/Resources/Articles/tabid/115/ID/3332/Techniques-to-Prioritize-Requirements.aspx). 
-Type: Identify and justify whether your requirement is a product requirement or process requirement. Identify and justify if your requirement is a functional requirement or nonfunctional requirement.
+Identification: F.I.A.-1. 
+Stakeholder Priority: High priority. The purpose of this requirement is to abide by the Freedom of Information Act, a federal regulation. Failing to meet this requirement could be catastrophic to Hodge's University and should be of the highest priority.
+Type: Non-Functional. This requirement describes why the system needs to have open information to meet government regulations. 
