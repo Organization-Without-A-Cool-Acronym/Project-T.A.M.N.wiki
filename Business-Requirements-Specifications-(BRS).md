@@ -85,5 +85,6 @@ Servers will be wiped to secure users' data and then shutdown. Any hardware used
 Project budget is $10,000
 
 8). Appendix
+
 8.1 Acronyms and abbreviations
 T.A.M.N: That Acronym Means Nothing
