@@ -1,4 +1,5 @@
 1). Introduction
+
 1.1 Business purpose
 Business is trying to solve the global parking spaces issue in all of Florida and around the world. This software will have potential to clear cities of uneeded parking while also knowing where to park when you hit a destination.
 
@@ -18,6 +19,7 @@ Major stakeholders are the advertisers who will be featured on the app.
 Dominic: Head of operations
 
 3). Business management requirements
+
 3.1 Business environment
 External and internal factors will depend on how good the technology becomes in the future and how many people use this application. Market trends right now I think are in great need because more and more people are moving in and out of cities every year. App can help a major problem of all Americans and people around the world who use car transportation to work.
 
@@ -34,6 +36,7 @@ Current movement of cars using the app
 How many spots will be taken in garages or crowded lots like beach parking.
 How many people scan in and how many people scan out.
 4). Business operational requirements
+
 4.1 Business processes
 The software is the backbone to the entire operations, how the software will run and be used is how the business operations will go through day in and day out.
 
@@ -53,6 +56,7 @@ The level of quality will be low. The required amount will depend on how busy th
 Currently unable to identify business structure.
 
 5). Preliminary operational concept of proposed system
+
 5.1 Preliminary operational concept
 System is currently planned to have the following features:
 
@@ -64,6 +68,7 @@ Stakeholders will have advertisements.
 Customers will access the system through parking app. Administrators will access the system through the office.
 
 6). Other preliminary life-cycle concepts
+
 6.1 Preliminary acquisition concept
 Software will be available through the apple store. The company will also work with other businesses and organizations (such as malls, universities, local governments, etc.) to get them involved on the app.
 
