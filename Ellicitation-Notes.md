@@ -17,3 +17,4 @@ Stakeholders can be identified by interviewing the client, running user stories 
 * Business rules - Constrains that are set by the company commisioning the software. Understanding these rules help determine what the software must do to stay in line with the company's vision
 * Operational environment - Requirements derived from the environment in which it will be used such as timing or performance constraints.
 * Organizational environment - These requirements make the software adhere to the structure, culture and environment of the organization which will make use of it.
+https://github.com/Organization-Without-A-Cool-Acronym/Project-T.A.M.N/wiki/User-Characteristics
