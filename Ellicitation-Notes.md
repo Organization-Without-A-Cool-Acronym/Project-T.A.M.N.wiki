@@ -1,6 +1,7 @@
 # Ellicitation Notes
 ## General Techniques
-Stuff
+* Interview - Best way to get requirements is by talking to the client and figuring out what they want.
+* Scenarios - Run through how the software functions yourself and ask what would happen if the user were to do something that would stray from the "Sunny day" scenario where everything happens perfectly.
 ## Examples of Stakeholders
 * Users - People who interact with the system/product
 * Customers - Those who have commisioned the software to be made
